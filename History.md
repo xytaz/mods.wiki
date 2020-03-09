@@ -1,5 +1,3 @@
-## History
-
 _This section is a summary of the [first 15 minutes of this video](https://vimeopro.com/academany/fab-2019/video/320050289)._
 
 `mods` is the most recent member of a line of tools developed initially for the FabLab network to bridge the gap between the numerous file formats used in digital fabrication and the machines that may or may not understand those file formats. It then gradually grew into a more capable tool. Here is a brief run-through of how `mods` came to be:

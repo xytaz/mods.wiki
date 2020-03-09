@@ -2,7 +2,7 @@ Table of Contents
 
 [Home](Home)
 
-[History](01-history)
+[History](History)
 
 [Setup](02-setup)
 
