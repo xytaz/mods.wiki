@@ -6,8 +6,8 @@ Table of Contents
 
 [Setup](02-setup)
 
-[Mods 101](03-mods-101)
+[`mods` 101](03-mods-101)
 
 [Practical Applications](04-practical-applications)
 
-[Extending mods](05-extending-mods)
+[Extending `mods`](05-extending-mods)
