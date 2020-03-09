@@ -1,5 +1,3 @@
-## Practical Applications
-
 Several programs have been set up in `mods` for use as part of the most common digital fabrication techniques, including:
 
 1. Cut (vinyl)
@@ -188,7 +186,7 @@ For `mods` to bypass/replace such software and talk to the machine directly, it 
 
 ##### Connecting to a machine
 
-Assuming you have set up a [local instance](02-setup) on the computer connected to the machine:
+Assuming you have set up a [local instance](Setup) on the computer connected to the machine:
 
 1. Open a terminal window at the root directory of the `mods` repo then navigate to the `js` directory and run the relevant webserver.
 

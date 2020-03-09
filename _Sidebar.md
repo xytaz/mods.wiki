@@ -4,10 +4,10 @@ Table of Contents
 
 [History](History)
 
-[Setup](02-setup)
+[Setup](Setup)
 
-[`mods` 101](03-mods-101)
+[`mods` 101](mods 101)
 
-[Practical Applications](04-practical-applications)
+[Practical Applications](Practical Applications)
 
-[Extending `mods`](05-extending-mods)
+[Extending `mods`](Extending mods)

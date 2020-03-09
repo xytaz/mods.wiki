@@ -1,5 +1,3 @@
-## Setup
-
 You can always use the hosted instance of `mods` at [http://mods.cba.mit.edu](http://mods.cba.mit.edu). However, you may want to consider setting up a local instance if you plan to:
 
 1. Connect `mods` to machines connected to your computer (e.g. CNC mill or laser cutter).
@@ -47,7 +45,7 @@ node printserver.js
 node serialserver.js ::ffff:127.0.0.1 1234
 # OR similar scripts
 ```
-See _[Practical Applications](04-practical-applications)_ for more details.
+See _[Practical Applications](Practical Applications)_ for more details.
 
 ### Troubleshooting
 

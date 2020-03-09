@@ -1,12 +1,10 @@
-## Extending `mods`
-
 _Heads-up! This tutorial requires basic programming knowledge._
 
 The power of `mods` lies in its flexibility and extensibility. There comes a point where you want to get even more out of it, and with only a little bit of coding, you can go a long way.
 
 We will now take a look at how the `mods` repo is structured and how a module is built. But before we do, let's talk about that `edit` button you see under the title of each module:
 
-1. Even though it is possible to edit modules in the browser if you click the `edit` button, it is much more convenient to set up a local instance and edit files in a proper text editor. We will also need access to the file structure, so take a minute to set up a [local instance](02-setup) if you haven't already.
+1. Even though it is possible to edit modules in the browser if you click the `edit` button, it is much more convenient to set up a local instance and edit files in a proper text editor. We will also need access to the file structure, so take a minute to set up a [local instance](Setup) if you haven't already.
 
 2. If you click `edit` for a module, you will see a button saying `reload from server` at the top left. We _will_ use this nice button to update a module after we have edited it locally without having to reload the whole browser tab or add/remove/connect the same module over and over again. Keep this tip in mind for later.
 
