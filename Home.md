@@ -6,7 +6,7 @@
 
 You can use mods, for example, to take a digital design in one file format, convert it into another, apply an algorithm to generate code that a machine can understand, and then send that code directly to a connected instance of that machine. These steps are each managed independently and can be mixed and matched to get an endless number of workflows.
 
-![](docs/images/hero.png)
+![](images/hero.png)
 
 Mods rhymes with _pods_ and is usually spelled with a lowercase _m_ unless at the beginning of a sentence. The name is a hint at the tool's emphasis on modular architecture.
 
