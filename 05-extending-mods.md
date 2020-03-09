@@ -1,20 +1,18 @@
-# Mods: Documentation
-
-## Extending mods
+## Extending `mods`
 
 _Heads-up! This tutorial requires basic programming knowledge._
 
-The power of mods lies in its flexibility and extensibility. There comes a point where you want to get even more out of it, and with only a little bit of coding, you can go a long way.
+The power of `mods` lies in its flexibility and extensibility. There comes a point where you want to get even more out of it, and with only a little bit of coding, you can go a long way.
 
-We will now take a look at how the mods repo is structured and how a module is built. But before we do, let's talk about that `edit` button you see under the title of each module:
+We will now take a look at how the `mods` repo is structured and how a module is built. But before we do, let's talk about that `edit` button you see under the title of each module:
 
-1. Even though it is possible to edit modules in the browser if you click the `edit` button, it is much more convenient to set up a local instance and edit files in a proper text editor. We will also need access to the file structure, so take a minute to set up a [local instance](02-setup.md) if you haven't already.
+1. Even though it is possible to edit modules in the browser if you click the `edit` button, it is much more convenient to set up a local instance and edit files in a proper text editor. We will also need access to the file structure, so take a minute to set up a [local instance](02-setup) if you haven't already.
 
 2. If you click `edit` for a module, you will see a button saying `reload from server` at the top left. We _will_ use this nice button to update a module after we have edited it locally without having to reload the whole browser tab or add/remove/connect the same module over and over again. Keep this tip in mind for later.
 
 ### The mods repo
 
-- The mods "shell" itself can be found in `js/mods.js`. This is the foundation of the entire web app.
+- The `mods` "shell" itself can be found in `js/mods.js`. This is the foundation of the entire web app.
 
 - `js` has other scripts, the most note-worthy of which are those for serial and device servers.
 
@@ -82,7 +80,7 @@ Here is an overview of the different blocks making up a module:
 - **`outputs`**
     
     Declare outputs. Each output will take properties similar an input. The primary difference is that the event function:
-        - is not triggered automatically by mods but has to be invoked by the module itself at some point.
+        - is not triggered automatically by `mods` but has to be invoked by the module itself at some point.
         - is not by default passed any argument unless you define it as such.
 
     ```
@@ -130,17 +128,17 @@ The best way to see how all of this works is by creating a module from scratch.
 
 ### Example: Color slider
 
-Let's pretend you need an RGB color slider. You get excited, go to mods, right-click, pick `modules`, pick `open server modules`, scroll all the way to bottom and pick `slider` from the `ui` section, you do that two more times, getting three sliders in total, and then you do the same and add one `color` module.
+Let's pretend you need an RGB color slider. You get excited, go to `mods`, right-click, pick `modules`, pick `open server modules`, scroll all the way to bottom and pick `slider` from the `ui` section, you do that two more times, getting three sliders in total, and then you do the same and add one `color` module.
 
 You stare at the screen and realize that there are three outputs (the type is insignificant for now) and only one input (of type `array`). You try to connect all the outputs to the same input, but nothing happens when you move the sliders.
 
-You clearly need a way to take in those three outputs and package them into an array — a great excuse to create your first mods module. Well, you could modify the `color` module, but let's skip this option for the sake of learning.
+You clearly need a way to take in those three outputs and package them into an array — a great excuse to create your first `mods` module. Well, you could modify the `color` module, but let's skip this option for the sake of learning.
 
 ![](images/color-slider.png)
 
 1. Start by copying the file `modules/module/blank`. Keep it in the same folder for now and call it whatever you like unless you can't think of any names better than `three-to-array`.
 
-2. With the terminal at the root of mods, run `./make`. Go back to mods in the browser, refresh, and you should now see the new module in the list of server modules. You can add it to the canvas, but you'll see that it's still an empty module that does nothing.
+2. With the terminal at the root of `mods`, run `./make`. Go back to `mods` in the browser, refresh, and you should now see the new module in the list of server modules. You can add it to the canvas, but you'll see that it's still an empty module that does nothing.
 
 3. Now we're ready to edit the module to do something useful. In your preferred text editor, open the file and start changing the name of the module. It is good practice to have this name match the actual file name, but it doesn't have to.
 
@@ -211,7 +209,7 @@ You clearly need a way to take in those three outputs and package them into an a
 
     The way you trigger an output event is by `outputs.output_name.event()`. In the previous step, we used `outputs.rgb.event(array)`.
 
-    In the output `event` itself, you can do more processing before you actually notify mods and "submit" the output to the outside world, which you can do using `mods.output(mod,'output_name',output_value)`.
+    In the output `event` itself, you can do more processing before you actually notify `mods` and "submit" the output to the outside world, which you can do using `mods.output(mod,'output_name',output_value)`.
 
     It's okay if things seem a bit confusing. It will make much more sense if you browse more examples of existing modules and do some experimentation on your own.
 
@@ -229,10 +227,10 @@ You clearly need a way to take in those three outputs and package them into an a
     ```
 
 8. Let's take a minute and recap how the chain of events goes. When an input of a module is connected to something and changes its value:
-    - Mods automatically triggers the corresponding input event which you yourself defined in the module.
+    - `mods` automatically triggers the corresponding input event which you yourself defined in the module.
     - In the input event, you generally want to capture the input value found in `evt.detail` and trigger a processing/local function.
     - In the processing function, you do somethings and ideally trigger the relevant output event `outputs.output_name.event()` and maybe pass it an argument.
-    - In the output event you can do more processing, but you definitely want to submit the value to mods `mods.output(mod,'output_name',output_value)` so it can take care of things from there.
+    - In the output event you can do more processing, but you definitely want to submit the value to `mods` `mods.output(mod,'output_name',output_value)` so it can take care of things from there.
 
 9. Now, you can go ahead and test the module. Add it to the canvas, connect the sliders and color modules. Make sure to set the `max` values on the sliders to `255` instead of just `1`. Try to move around the sliders.
 
@@ -286,7 +284,7 @@ You clearly need a way to take in those three outputs and package them into an a
     }
     ```
 
-13. Now we're ready to test. If all looks good, pat yourself on the back. You have just created your first mods mod.
+13. Now we're ready to test. If all looks good, pat yourself on the back. You have just created your first `mods` mod.
 
     Here is the module code in its entirety for reference:
     

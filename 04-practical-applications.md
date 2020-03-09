@@ -1,23 +1,21 @@
-# Mods: Documentation
-
 ## Practical Applications
 
-Several programs have been set up in mods for use as part of the most common digital fabrication techniques, including:
+Several programs have been set up in `mods` for use as part of the most common digital fabrication techniques, including:
 
 1. Cut (vinyl)
 2. Cut (laser)
 3. Mill 2D
 4. Mill 2.5D
 
-This tutorial focuses on 2D milling and demonstrates how mods can be used end-to-end.
+This tutorial focuses on 2D milling and demonstrates how `mods` can be used end-to-end.
 
 @TODO: Prepare tutorials for the other techniques.
 
 ### PCB milling
 
-One of the first HTMAA/FabAcademy assignments for which mods proves very useful is [making an in-circuit programmer](http://fab.cba.mit.edu/classes/863.16/doc/projects/ftsmin/index.html) during the [Electronics Production](http://academy.cba.mit.edu/classes/electronics_production/index.html) week.
+One of the first HTMAA/FabAcademy assignments for which `mods` proves very useful is [making an in-circuit programmer](http://fab.cba.mit.edu/classes/863.16/doc/projects/ftsmin/index.html) during the [Electronics Production](http://academy.cba.mit.edu/classes/electronics_production/index.html) week.
 
-There is a set of mods programs that aid you in the process:
+There is a set of `mods` programs that aid you in the process:
 
 1. Generate toolpaths and G-code file
 	```
@@ -34,13 +32,13 @@ Notes:
 
 - You could generate toolpaths only using `processes / mill / raster`, though it is not all that useful on its own. The programs mentioned above build on it and go further.
 - There are `svg` flavors of most `png` programs.
-- The industry-standard, and recommended, format for PCB designs is [`gbr` — Gerber files](https://en.wikipedia.org/wiki/Gerber_format), instead of using image files like `png`. Make sure to learn how to generate and handle Gerber files in the [Electronics Design](http://academy.cba.mit.edu/classes/electronics_design/index.html) week, keeping in mind that mods does not currently support importing Gerber files.
+- The industry-standard, and recommended, format for PCB designs is [`gbr` — Gerber files](https://en.wikipedia.org/wiki/Gerber_format), instead of using image files like `png`. Make sure to learn how to generate and handle Gerber files in the [Electronics Design](http://academy.cba.mit.edu/classes/electronics_design/index.html) week, keeping in mind that `mods` does not currently support importing Gerber files.
 
 #### Part 1: Generate toolpaths and G-code file
 
 ![](images/pcb-mill.png)
   
-In mods, open the program (not module) `machines / G-code / mill 2D png` then follow these steps, where each refers to a module requiring your input:
+In `mods`, open the program (not module) `machines / G-code / mill 2D png` then follow these steps, where each refers to a module requiring your input:
 
 1. **`read png`**
 
@@ -163,7 +161,7 @@ In mods, open the program (not module) `machines / G-code / mill 2D png` then fo
 
 	After a few seconds, a `.nc` file will be downloaded, which you can then load into the software that comes with the machine or a tool such as [UGS (Universal Gcode Sender)](https://winder.github.io/ugs_website/) to send G-code to a connected machine.
 
-	Or you can use mods to do that.
+	Or you can use `mods` to do that.
 
 #### Part 2: Send commands to a machine
 
@@ -171,17 +169,17 @@ In mods, open the program (not module) `machines / G-code / mill 2D png` then fo
 
 It is common practice for most digital fabrication machine manufacturers to provide their own, mostly proprietary, software to operate their machines. Desktop software assumes that the machine being operated is connected to the same computer via a serial port (e.g. USB) or to the same network via Ethernet or WiFi.
 
-For mods to bypass/replace such software and talk to the machine directly, it has to:
+For `mods` to bypass/replace such software and talk to the machine directly, it has to:
 
 1. Have a connection with the machine
 
-	Given that mods runs in the browser (client side), it does not by default have access to low-level hardware such as serial ports, for security reasons. One way to overcome this is to have a tiny webserver which does have access to serial ports and send messages from the client side to the server side via websockets.
+	Given that `mods` runs in the browser (client side), it does not by default have access to low-level hardware such as serial ports, for security reasons. One way to overcome this is to have a tiny webserver which does have access to serial ports and send messages from the client side to the server side via websockets.
 
 2. Send commands in a format the machine understands
 
 	G-code is one of the standards, but it is far from sufficient to run a machine. Here, again, most manufacturers choose to keep documentation proprietary.
 
-	Through special agreements with a set of manufacturers (@CONFIRM), mods has implemented interfaces for the following machines, each of which having its own module/program:
+	Through special agreements with a set of manufacturers (@CONFIRM), `mods` has implemented interfaces for the following machines, each of which having its own module/program:
 
 	- Vinyl Cutter ([Roland GX-24](https://www.rolanddga.com/support/products/cutting/camm-1-gx-24-24-vinyl-cutter))
 	- Laser Cutter ([Epilog](https://www.epiloglaser.com), [Trotec](https://www.troteclaser.com/en/laser-machines/))
@@ -190,9 +188,9 @@ For mods to bypass/replace such software and talk to the machine directly, it ha
 
 ##### Connecting to a machine
 
-Assuming you have set up a [local instance](02-setup.md) on the computer connected to the machine:
+Assuming you have set up a [local instance](02-setup) on the computer connected to the machine:
 
-1. Open a terminal window at the root directory of the mods repo then navigate to the `js` directory and run the relevant webserver.
+1. Open a terminal window at the root directory of the `mods` repo then navigate to the `js` directory and run the relevant webserver.
 
 	```
 	cd js
@@ -203,7 +201,7 @@ Assuming you have set up a [local instance](02-setup.md) on the computer connect
 
 	@TODO: Add more details about which script is for which machine.
 
-2. Back to mods in the browser, open a program that allows you to connect to the desired machine. The names of such programs typically end with `connect`.
+2. Back to `mods` in the browser, open a program that allows you to connect to the desired machine. The names of such programs typically end with `connect`.
 
 	```
 	machines / Roland / mill / MDX-20 / PCB png
@@ -223,7 +221,7 @@ Assuming you have set up a [local instance](02-setup.md) on the computer connect
 
 	- _**address**_
 
-		Enter `127.0.0.1` if you are running the main mods server (`http-server`) and the websocket server(s) on the same computer. If not, enter the IP address of the machine running the websocket server(s).
+		Enter `127.0.0.1` if you are running the main `mods` server (`http-server`) and the websocket server(s) on the same computer. If not, enter the IP address of the machine running the websocket server(s).
 
 	- _**port**_
 
