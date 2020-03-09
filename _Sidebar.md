@@ -1,13 +1,13 @@
-sidebar
+Table of Contents
 
-[Home](Home.md)
+[Home](Home)
 
-[History](01-history.md)
+[History](01-history)
 
-[Setup](02-setup.md)
+[Setup](02-setup)
 
-[Mods 101](03-mods-101.md)
+[Mods 101](03-mods-101)
 
-[Practical Applications](04-practical-applications.md)
+[Practical Applications](04-practical-applications)
 
-[Extending mods](05-extending-mods.md)
+[Extending mods](05-extending-mods)
