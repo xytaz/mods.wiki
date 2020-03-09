@@ -1,4 +1,4 @@
-## Background
+## Introduction
 
 [`mods`](http://mods.cba.mit.edu) is a software tool developed by MIT's Center for Bits and Atoms (CBA) to help build digital fabrication workflows in a modular way. It focuses primarily on machines available in [FabLabs](https://fablabs.io), such as laser cutters, vinyl cutters, and CNC mills. It is also one of the tools featured throughout the [How to Make (Almost) Anything](http://fab.cba.mit.edu/classes/MAS.863/) course and [FabAcademy](http://fabacademy.org/).
 
