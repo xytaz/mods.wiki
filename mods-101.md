@@ -1,3 +1,8 @@
+**Content**
+
+- [Navigating around](navigating-around)
+- [Hello, World!](hello-World)
+
 `mods` is all about making complex workflows _(programs)_ from simpler building blocks _(modules)_. As you would expect, each of these modules would ideally do one specific task by receiving inputs, doing some processing, and then passing on the results. These modules can be combined in an unlimited number of ways to form more complex programs.
 
 The best way to get to know a tool is to tinker with it. Open [`mods`](http://mods.cba.mit.edu/) in the browser and follow along.

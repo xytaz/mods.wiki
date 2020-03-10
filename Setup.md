@@ -4,8 +4,6 @@
 - [Special scripts](#special-scripts)
 - [Troubleshooting](#troubleshooting)
 
-===
-
 > **Note** This is a lower-level guide on how to run `mods` locally. [`mods` CE](https://github.com/fabfoundation/mods) has some handy scripts to automate the process, which you can find details on in the main README of the repo.
 
 You can always use the hosted instance of [`mods` CBA](http://mods.cba.mit.edu) or [`mods` CE](https://fabfoundation.github.io/mods/). However, you may want to consider setting up a local instance if you plan to:
