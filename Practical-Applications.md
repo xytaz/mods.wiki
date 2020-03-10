@@ -15,7 +15,7 @@ This tutorial focuses on 2D milling and demonstrates how `mods` can be used end-
 
 ### PCB milling
 
-One of the first HTMAA/FabAcademy assignments for which `mods` proves very useful is [making an in-circuit programmer](http://fab.cba.mit.edu/classes/863.16/doc/projects/ftsmin/index.html) during the [Electronics Production](http://academy.cba.mit.edu/classes/electronics_production/index.html) week.
+One of the first HTMAA and Fab Academy assignments for which `mods` proves very useful is [making an in-circuit programmer](http://fab.cba.mit.edu/classes/863.16/doc/projects/ftsmin/index.html) during the [Electronics Production](http://academy.cba.mit.edu/classes/electronics_production/index.html) week.
 
 There is a set of `mods` programs that aid you in the process:
 
