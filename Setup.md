@@ -45,7 +45,7 @@ node printserver.js
 node serialserver.js ::ffff:127.0.0.1 1234
 # OR similar scripts
 ```
-See _[Practical Applications](Practical Applications)_ for more details.
+See _[Practical Applications](Practical-Applications)_ for more details.
 
 ### Troubleshooting
 
