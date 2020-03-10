@@ -1,6 +1,8 @@
 _This is a lower-level guide on how to run `mods` locally. [`mods` CE](https://github.com/fabfoundation/mods) has some handy scripts to automate the process, which you can find details on in the main README of the repo._
 
-You can always use the hosted instance of `mods` at [http://mods.cba.mit.edu](http://mods.cba.mit.edu) (or [`mods` CE](https://fabfoundation.github.io/mods/)). However, you may want to consider setting up a local instance if you plan to:
+===
+
+You can always use the hosted instance of [`mods` CBA](http://mods.cba.mit.edu) or [`mods` CE](https://fabfoundation.github.io/mods/). However, you may want to consider setting up a local instance if you plan to:
 
 1. Connect `mods` to machines connected to your computer (e.g. CNC mill or laser cutter).
 2. Modify modules beyond simple code adjustments.

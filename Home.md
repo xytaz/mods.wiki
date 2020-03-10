@@ -8,10 +8,10 @@ You can use `mods`, for example, to take a digital design in one file format, co
 
 ## About `mods` CBA and CE
 
-As of this writing (March 2020), `mods` has two versions, which will eventually be merged into one.
+As of this writing (March 2020), `mods` has two versions, which will eventually be merged into one:
 
 - `mods` CBA ([app](http://mods.cba.mit.edu/), [source](https://gitlab.cba.mit.edu/pub/mods/tree/master)), which serves as a research tool for rapid development of new functionality by the CBA team.
 
 - `mods` CE ([app](https://fabfoundation.github.io/mods/), [source](https://github.com/fabfoundation/mods)), which is a hard-fork of `mods` CBA open for public contribution and home to a variety of functional and UX enhancements.
 
-This wiki serves as a resource for both despite the (mostly) minor differences in the UI and other functionality.
+This wiki serves as a resource for both despite the (mostly minor) differences in the UI and some functionality.
