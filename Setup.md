@@ -1,3 +1,9 @@
+**Content**
+
+- [Serving locally](#serving-locally)
+- [Special scripts](#special-scripts)
+- [Troubleshooting](#troubleshooting)
+
 _**Note** This is a lower-level guide on how to run `mods` locally. [`mods` CE](https://github.com/fabfoundation/mods) has some handy scripts to automate the process, which you can find details on in the main README of the repo._
 
 You can always use the hosted instance of [`mods` CBA](http://mods.cba.mit.edu) or [`mods` CE](https://fabfoundation.github.io/mods/). However, you may want to consider setting up a local instance if you plan to:
@@ -31,9 +37,9 @@ git clone https://gitlab.cba.mit.edu/pub/mods.git
 git clone ssh://git@gitlab.cba.mit.edu:846/pub/mods.git
 
 # CE
-https://github.com/fabfoundation/mods.git
+git clone https://github.com/fabfoundation/mods.git
 ## OR
-git@github.com:fabfoundation/mods.git
+git clone git@github.com:fabfoundation/mods.git
 ```
 
 4. Navigate to the root of the `mods` repo just cloned and start the "main" server.
