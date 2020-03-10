@@ -1,4 +1,4 @@
-_Heads-up! This tutorial requires basic programming knowledge._
+_**Heads-up!** This tutorial requires basic programming knowledge._
 
 The power of `mods` lies in its flexibility and extensibility. There comes a point where you want to get even more out of it, and with only a little bit of coding, you can go a long way.
 
