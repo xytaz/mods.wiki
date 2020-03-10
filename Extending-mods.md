@@ -1,4 +1,10 @@
-_**Heads-up!** This tutorial requires basic programming knowledge._
+**Content**
+
+- [The mods repo](#the-mods-repo)
+- [Anatomy of a "mod"](#anatomy-of-a-mod)
+- [Example: Color slider](#example-color-slider)
+
+> **Heads-up!** This tutorial requires basic programming knowledge.
 
 The power of `mods` lies in its flexibility and extensibility. There comes a point where you want to get even more out of it, and with only a little bit of coding, you can go a long way.
 
