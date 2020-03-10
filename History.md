@@ -1,10 +1,10 @@
 **Content**
 
-- ['cam.py'](#campy)
-- ['cad.py'](#cadpy)
-- ['Kokompe'](#kokompe)
-- ['Fab Modules'](#fab-modules)
-- ['mods'](#mods)
+- [`cam.py`](#campy)
+- [`cad.py`](#cadpy)
+- [`Kokompe`](#kokompe)
+- [`Fab Modules`](#fab-modules)
+- [`mods`](#mods)
 - [Related projects](#related-projects)
 
 > This section is a summary of the [first 15 minutes of this video](https://vimeopro.com/academany/fab-2019/video/320050289).
