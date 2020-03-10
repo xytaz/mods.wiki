@@ -11,7 +11,7 @@
 
 `mods` is the most recent member of a line of tools developed initially for the Fab Lab network to bridge the gap between the numerous file formats used in digital fabrication and the machines that may or may not understand those file formats. It then gradually grew into a more capable tool. Here is a brief run-through of how `mods` came to be:
 
-@CONFIRM: Dates and names in this page.
+@CONFIRM: Dates and names in the following sections.
 
 ### `cam.py`
 
