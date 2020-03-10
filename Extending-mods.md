@@ -132,7 +132,7 @@ The best way to see how all of this works is by creating a module from scratch.
 
 ### Example: Color slider
 
-Let's pretend you need an RGB color slider. You get excited, go to `mods`, right-click, pick `modules`, pick `open server modules`, scroll all the way to bottom and pick `slider` from the `ui` section, you do that two more times, getting three sliders in total, and then you do the same and add one `color` module.
+Let's pretend you need an RGB color slider. You get excited, go to `mods`, right-click, pick `modules`, pick `open server modules`, add a `slider` from the `ui` section, you do that two more times, getting three sliders in total, and then you do the same and add one `color` module.
 
 You stare at the screen and realize that there are three outputs (the type is insignificant for now) and only one input (of type `array`). You try to connect all the outputs to the same input, but nothing happens when you move the sliders.
 

@@ -27,7 +27,7 @@
   - _By:_ Neil Gershenfeld
   - _Language:_ Python
   - _Description:_ The tool provided simple geometry representation, meaning it was possible to work with designs and not just deal with files. The main shortcoming of cad.py was that it was a preset program when there was a desire to build workflows combining its capabilities in multiple ways.
-  - _Links:_ @TODO: Find link to original cad.py. The closest we have is at the very bottom of [this page](http://makeyourbot.wikidot.com/cad-py).
+  - _Links:_ @CONFIRM: No link to original cad.py. The closest we have is at the very bottom of [this page](http://makeyourbot.wikidot.com/cad-py).
 
 ### `Kokompe`
 
